@@ -1,0 +1,70 @@
+{
+ "condemned": {
+  "rows": 3594,
+  "unique_parcels": 2917,
+  "create_min": "2020-05-19",
+  "create_max": "2026-10-26",
+  "inspection_status_counts": {
+   "Active": 3594
+  },
+  "latest_result_counts": {
+   "Fail": 2152,
+   "Pass": 1135,
+   "NaN": 307
+  },
+  "property_type_counts": {
+   "Condemned/Dead End Property": 3594
+  },
+  "top_neighborhoods": {
+   "Homewood North": 213,
+   "Lincoln-Lemington-Belmar": 213,
+   "Perry South": 212,
+   "Marshall-Shadeland": 203,
+   "Hazelwood": 201,
+   "Middle Hill": 181,
+   "Knoxville": 179,
+   "Beltzhoover": 148,
+   "Homewood South": 146,
+   "Sheraden": 109,
+   "Carrick": 101,
+   "East Hills": 94
+  },
+  "created_by_year": {
+   "2020": 1096,
+   "2021": 223,
+   "2022": 303,
+   "2023": 479,
+   "2024": 528,
+   "2025": 345,
+   "2026": 620
+  },
+  "parcels_latest_result_counts": {
+   "Fail": 1614,
+   "Pass": 1048,
+   "NaN": 255
+  },
+  "parcels_fail_share_of_inspected": 0.6063
+ },
+ "assessments_base": {
+  "rows": 142396,
+  "unique_parcels": 142396,
+  "asof": [
+   "2026-11-30"
+  ],
+  "class_top": {
+   "RESIDENTIAL": 118970,
+   "COMMERCIAL": 11379,
+   "GOVERNMENT": 10311,
+   "INDUSTRIAL": 840,
+   "UTILITIES": 592,
+   "OTHER": 297,
+   "AGRICULTURAL": 7
+  },
+  "median_fmv_all": 62700.0,
+  "residential_parcels": 118970,
+  "median_fmv_residential": 65400.0,
+  "mail_state_known_share": 0.9906,
+  "out_of_state_share_known": 0.0559
+ },
+ "condemned_rate_city_parcels": 0.0205
+}
